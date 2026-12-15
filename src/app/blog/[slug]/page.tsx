@@ -56,7 +56,7 @@ export async function generateMetadata({
   const canonicalURL = `${baseURL}${blog.path}/${post.slug}`;
 
   return {
-    title: post.metadata.title,
+    title: post.metadata.metaTitle || post.metadata.title,
     description: post.metadata.summary,
     keywords: post.metadata.keywords?.join(", ") || "",
     openGraph: {

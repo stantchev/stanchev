@@ -29,6 +29,12 @@ const nextConfig = {
   
   compress: true,
   
+  async redirects() {
+    return [
+      { source: '/blog/seo_problemi_i_reshenia_2025', destination: '/blog/seo-problemi-i-reshenia-2025', permanent: true },
+    ];
+  },
+  
   async headers() {
     return [
       {

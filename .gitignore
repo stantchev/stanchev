@@ -49,3 +49,7 @@ Thumbs.db
 
 # local scratch
 *.local
+
+# SEO research (competitor SERP checks, keywords) - local only
+/seo/
+/scripts/serp-check.mjs

@@ -5,6 +5,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "serp": "node scripts/serp-check.mjs",
     "lint": "eslint ."
   },
   "dependencies": {
