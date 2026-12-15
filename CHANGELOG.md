@@ -8,12 +8,57 @@ patch marks fixes.
 
 | Version | Date | Summary |
 |---|---|---|
+| [3.2](#32---2026-12-15) | 2026-12-15 | Long-tail search targeting: 3 rewritten guides, 1 new post, service page metadata, old URL redirects |
 | [3.1](#31---2026-11-26) | 2026-11-26 | Shopify and WooCommerce SEO pages, 5 new posts, CTR metadata, indexing fixes, Next.js 16.4.6 |
 | [3.0](#30---2026-11-03) | 2026-11-03 | Full redesign, GEO and LLM SEO, web development services, content growth from 30 to 61 posts |
 | [2.2](#22---2025-10-02) | 2025-10-02 | Theme system, Bulgarian localization, structured data, Off-Page SEO service |
 | [2.0](#20---2025-10-01) | 2025-10-01 | Performance layer: critical CSS, service worker, loading states |
 | [1.1.0](#110---2025-06-26) | 2025-06-26 | Content and layout refinements |
 | [1.0.1](#101---2025-06-24) | 2025-06-24 | Header fixes |
+
+---
+
+## [3.2] - 2026-12-15
+
+Focus: rank for the long-tail queries (five or more words) that Search Console showed with
+impressions but almost no clicks. Each change below was mapped to the page that Google already shows
+for the query, checked in Search Console before editing.
+
+### Added
+- **New post** `white-hat-seo-strategiya-za-obratni-vrazki`: white hat techniques and a six-step
+  backlink strategy, with a dedicated cover image (1200x675, 74 KB).
+- **Redirects** for old Cyrillic service URLs that Google still showed and that returned 404:
+  `/услуги`, `/услуги/ключови-думи` and `/услуги/линк-билдинг` now redirect permanently to
+  `/seo-uslugi`, `/seo-uslugi/keyword-research` and `/seo-uslugi/link-building`.
+- **Short `metaTitle`** for 19 blog posts, so the title shown in Google fits without truncation.
+
+### Changed
+- **Rewritten guides:**
+  - `seo-optimization-2025`: now "Как се прави SEO оптимизация: 10 стъпки (2026)", with a direct
+    answer at the top and one section per step (about 1,430 words, up from about 590).
+  - `seo-optimizacia-online-magazin`: full ecommerce guide covering categories, filters and
+    duplicate content, Product schema with EUR prices, speed, and OpenCart, WooCommerce, Shopify and
+    Magento specifics (about 1,320 words, up from about 680). Outdated FID replaced by INP and
+    unverified statistics removed.
+  - `seo-cena-2025`: title and summary now target "цена за SEO оптимизация на сайт", plus a short
+    price overview section aligned with the existing price tables.
+- **Service pages** (`services.ts`): titles, H1, keywords and one new FAQ each for OpenCart SEO
+  (OpenCart 3 and 4), keyword research ("SEO анализ на ключови думи"), link building (white hat,
+  backlink strategy) and LLM SEO (SEO with AI automation in Bulgaria).
+- **`/web`:** keywords and FAQ for dynamic websites and for clients in Sofia and other cities.
+- **Internal links** between the rewritten guides, the price post and the related service pages.
+- Renamed `seo_problemi_i_reshenia_2025` to `seo-problemi-i-reshenia-2025`, with a permanent
+  redirect from the old URL.
+
+### Removed
+- Search Console figures from this changelog; they are kept outside the repository.
+- The `serp` npm script; SEO research tooling and data are now local only.
+
+### Internal
+- `.gitignore` now excludes `/seo/` and `scripts/serp-check.mjs` (competitor SERP checks and
+  keyword research).
+- PageSpeed Insights baseline before this release (mobile, lab data): Performance 99, LCP 1.4 s,
+  CLS 0.041, TBT 60 ms. No speed changes were made in this release.
 
 ---
 
