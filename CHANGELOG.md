@@ -17,65 +17,6 @@ patch marks fixes.
 
 ---
 
-## Measurements: before and after 3.0
-
-The 3.0 release was deployed on **2026-11-03**. The tables compare two equal 22-day windows taken
-from Google Search Console (web search, property `https://stanchev.bg/`), so the numbers are
-comparable day for day. They are the baseline that 3.1 is measured against.
-
-### Search performance
-
-| Metric | Before 3.0<br>12 Oct - 2 Nov 2026 | After 3.0<br>3 Nov - 24 Nov 2026 | Change |
-|---|---:|---:|---:|
-| Clicks | 4 | 6 | +2 (+50%) |
-| Impressions | 1,990 | 2,430 | +440 (+22%) |
-| Average CTR | 0.2% | 0.2% | no change |
-| Average position | 55.8 | 43.1 | 12.7 places higher |
-
-Reading the numbers: visibility improved (more impressions at a clearly better position), but the
-click count is still very low, so CTR did not move. Absolute volumes are small, which means a gain
-or loss of a few clicks changes the percentages a lot. Treat the direction as meaningful and the
-size as indicative.
-
-### Site state
-
-| Metric | Before 3.0 | After 3.0 | At 3.1 |
-|---|---:|---:|---:|
-| Blog posts | 61 | 61 | 66 |
-| Pages (`page.tsx` routes) | 38 | 39 | 41 |
-| Case studies | 14 | 14 | 14 |
-| Services in `services.ts` | n/a | 24 | 26 |
-| Next.js / React | 15.3.2 / 19.0 | 16.4.4 / 19.3 | 16.4.6 / 19.3 |
-
-### Three-month Search Console snapshot at the time of 3.1
-
-Window 25 Aug - 24 Nov 2026, used as the starting point for the next comparison.
-
-| Metric | Value |
-|---|---:|
-| Clicks | 18 |
-| Impressions | 9,640 |
-| Average CTR | 0.2% |
-| Average position | 46.4 |
-| Indexed pages | 99 |
-| Not indexed | 21 |
-
-Not-indexed breakdown: 9 crawled but not indexed, 6 discovered but not indexed, 4 returning 404,
-2 excluded by `noindex`.
-
-Pages with the most impressions and almost no clicks, targeted by the 3.1 metadata rewrite:
-
-| Page | Clicks | Impressions |
-|---|---:|---:|
-| `/seo-uslugi` | 0 | 3,179 |
-| `/blog/seo-cena-2025` | 0 | 2,630 |
-| `/blog/kakvo-e-seo-konsultant` | 0 | 2,143 |
-
-**How to re-measure 3.1:** compare 4-6 weeks after deploy, using the same window length and the same
-property. Compare these three pages and the sitewide position, not total clicks alone.
-
----
-
 ## [3.1] - 2026-11-26
 
 Focus: broaden platform coverage, add content, fix the indexing problems found in Search Console,
@@ -205,5 +146,3 @@ development site. The release commit changed 183 files (+13,626 / -23,207 lines)
 - Versions 1.0.1 to 2.2 were reconstructed from tags and commit history; 3.0 and 3.1 reflect the
   current state of the repository. Between 2.2 and 3.0 about 420 commits were made without
   intermediate tags, so that period is summarized under 3.0.
-- Search Console figures come from the Google Search Console web interface and may be revised by
-  Google. Average position is impression-weighted.
