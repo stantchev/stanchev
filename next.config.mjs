@@ -32,6 +32,12 @@ const nextConfig = {
   async redirects() {
     return [
       { source: '/blog/seo_problemi_i_reshenia_2025', destination: '/blog/seo-problemi-i-reshenia-2025', permanent: true },
+      // Old Cyrillic service URLs still shown by Google (GSC, Dec 2026)
+      ...[
+        ['/услуги/ключови-думи', '/seo-uslugi/keyword-research'],
+        ['/услуги/линк-билдинг', '/seo-uslugi/link-building'],
+        ['/услуги', '/seo-uslugi'],
+      ].map(([from, to]) => ({ source: encodeURI(from), destination: to, permanent: true })),
     ];
   },
   
