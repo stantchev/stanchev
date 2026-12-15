@@ -99,6 +99,8 @@ export default function RootLayout({
     <html
       lang="bg"
       suppressHydrationWarning
+      data-theme="dark"
+      style={{ colorScheme: "dark" }}
       data-brand={style.brand}
       data-accent={style.accent}
       data-neutral={style.neutral}
@@ -149,18 +151,22 @@ export default function RootLayout({
                 { "@type": "City", name: "София" },
                 { "@type": "Country", name: "България" },
               ],
-              serviceType: [
-                "SEO оптимизация",
-                "Линк билдинг",
-                "SEO консултация",
-                "SEO анализ",
-                "Оптимизация на сайт",
-                "SEO одит",
-                "On-page оптимизация",
-                "Off-page оптимизация",
-                "Keyword research",
-                "SEO копирайтинг",
-              ],
+              hasOfferCatalog: {
+                "@type": "OfferCatalog",
+                name: "SEO услуги",
+                itemListElement: [
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO оптимизация", serviceType: "SEO оптимизация", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Линк билдинг", serviceType: "Линк билдинг", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO консултация", serviceType: "SEO консултация", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO анализ", serviceType: "SEO анализ", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Оптимизация на сайт", serviceType: "Оптимизация на сайт", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO одит", serviceType: "SEO одит", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "On-page оптимизация", serviceType: "On-page оптимизация", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Off-page оптимизация", serviceType: "Off-page оптимизация", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "Keyword research", serviceType: "Keyword research", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                  { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO копирайтинг", serviceType: "SEO копирайтинг", provider: { "@id": "https://stanchev.bg/#org" }, areaServed: { "@type": "Country", name: "България" } } },
+                ],
+              },
               sameAs: [
                 "https://maps.app.goo.gl/5hor1DWPhB2gbG2RA",
                 "https://github.com/stantchev/",
@@ -197,14 +203,8 @@ export default function RootLayout({
                 root.setAttribute("data-" + k, v)
               );
               
-              const saved = localStorage.getItem("data-theme");
-              const theme =
-                saved === "light" || saved === "dark"
-                  ? saved
-                  : saved === "system"
-                    ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
-                    : "dark";
-              root.setAttribute("data-theme", theme);
+              try { localStorage.setItem("data-theme", "dark"); } catch (_) {}
+              root.setAttribute("data-theme", "dark");
             } catch (e) {
               console.error(e);
               document.documentElement.setAttribute("data-theme", "dark");
