@@ -53,7 +53,7 @@ const routes: RoutesConfig = {
 const display: DisplayConfig = {
   location: true,
   time: true,
-  themeSwitcher: true,
+  themeSwitcher: false,
 };
 
 const protectedRoutes: ProtectedRoutesConfig = {};
@@ -93,7 +93,7 @@ const fonts: FontsConfig = {
 };
 
 const style: StyleConfig = {
-  theme: "system",
+  theme: "dark",
   neutral: "gray",
   brand: "cyan",
   accent: "red",

@@ -1053,10 +1053,10 @@ export const services: Service[] = [
     icon: "lightbulb",
     name: "GEO и LLM SEO",
     summary: "Оптимизация за цитиране в ChatGPT, Gemini, Perplexity и AI Overviews.",
-    metaTitle: "GEO и LLM SEO оптимизация за ChatGPT и AI | Stanchev Digital",
+    metaTitle: "AI SEO оптимизация (GEO) за Google, ChatGPT и Gemini | Stanchev Digital",
     metaDescription:
-      "GEO и LLM SEO оптимизация: как да бъде цитиран сайтът ви в ChatGPT, Gemini и AI Overviews. Достъп за ботове, структура, самооценка и честен подход.",
-    keywords: ["geo оптимизация", "llm seo", "ai seo", "aeo оптимизация", "генеративна оптимизация", "ai overviews оптимизация", "оптимизация за chatgpt", "цитиране в ai", "оптимизация за ai търсачки"],
+      "AI SEO оптимизация и GEO: оптимизация на търсачките с AI, за да ви цитират Google AI Overviews, ChatGPT, Gemini и Perplexity. LLM оптимизация без гаранции и трикове.",
+    keywords: ["ai seo оптимизация", "оптимизация на търсачките с ai", "ai оптимизация за google", "оптимизация за ai", "geo оптимизация", "geo ai оптимизация", "генеративна оптимизация", "генеративно seo", "llm оптимизация", "llm seo", "seo за chatgpt", "seo за gemini", "aeo оптимизация", "ai overviews оптимизация"],
     eyebrow: "GEO · AI SEO",
     h1: "GEO оптимизация - бъдете цитирани в отговорите на AI",
     lead:
